@@ -56,6 +56,8 @@ python main.py --skip-scrape --skip-preprocess
 
 ## Data format
 
+All applicant data in this repository is synthetic: They are fictional profiles created for demonstration purposes only.
+
 **Input — `data/applicants.csv`** (required columns):
 - `name`, `email`, `skills`, `years_experience`, `education`, `career_goal`
 - Any additional columns are passed to the preprocessing agent
@@ -75,6 +77,6 @@ python main.py --skip-scrape --skip-preprocess
 | Matching agent | claude-sonnet-4-6 | Judgment + web search — needs stronger model |
 
 ## Built with
-- [Anthropic Python SDK](https://github.com/anthropic/anthropic-sdk-python)
-- [Pandas](https://pandas.pydata.org/)
-- [Apify Client](https://docs.apify.com/api/client/python) (optional)
+- [Anthropic Python SDK]
+- [Pandas]
+- [Apify Client] (optional)
