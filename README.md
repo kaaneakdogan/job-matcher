@@ -2,7 +2,7 @@
 
 An automated job matching system built with the **Anthropic Claude API** for nonprofit workforce development contexts. Matches job seekers to open roles using a multi-stage AI pipeline with preprocessing layers to optimize cost and accuracy.
 
-I built the architecture for this agent through Make.com first. There, I engineered pre-processing layers to make the agent more efficient. Through pre-processing layers for applicant and job data, I managed to achieve 55% increase in throughput with only 10% increase in cost.
+I built the architecture for this agent through Make.com first. There, I engineered pre-processing layers to make the agent more efficient. Through pre-processing layers for applicant and job data, I managed to achieve 55% increase in throughput with only 10% increase in cost. I then rebuilt the architecture I made in Make.com in Python.
 
 ## What it does
 
