@@ -29,7 +29,7 @@ PATH 1: Apify scrape (optional)
 
 ```bash
 # 1. Clone and enter the project
-git clone https://github.com/yourusername/job-matcher
+git clone https://github.com/kaaneakdogan/job-matcher
 cd job-matcher
 
 # 2. Install dependencies
